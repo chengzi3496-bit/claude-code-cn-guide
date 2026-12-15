@@ -1,0 +1,18 @@
+{
+  "repo_name": "claude-code-cn-guide",
+  "visibility": "public",
+  "description": "Claude Code 与 Claude Pro / Max / Ultra / Team 中文开发者使用指南：CLI 认证与权限配置、v2.1.345 变更速览、额度优化、企业代理诊断、账号保护申诉与团队选型 FAQ",
+  "homepage": "https://chathds.com/tools/",
+  "topics": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "ai-coding",
+    "developer-guide",
+    "chinese",
+    "best-practices",
+    "cli"
+  ],
+  "default_branch": "main",
+  "license": "MIT"
+}
