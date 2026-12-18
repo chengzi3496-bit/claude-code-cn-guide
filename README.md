@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![Claude Code Reference](https://img.shields.io/badge/参考版本-v2.1.345_%7C_latest_v2.1.347-5c6bc0.svg)](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
-[![Free Tools](https://img.shields.io/badge/免费在线工具箱-chathds.com%2Ftools-2d9f6b.svg)](https://chathds.com/tools/)
+[![Free Tools](https://img.shields.io/badge/免费在线工具箱-chathds.com%2Ftools-2d9f6b.svg)](https://chathds.com/tools/?ref=gh-claude-code-cn)
 
 ---
 
@@ -123,11 +123,15 @@ flowchart TD
 
 ### 配套纯前端免费工具（浏览器本地运行，零登录、不上传数据）
 
-- 🧰 [免费 AI 开发者实用工具箱总览](https://chathds.com/tools/)
-- 🛡 [Claude / ChatGPT / Cursor 账号安全与防封交互式自检表](https://chathds.com/tools/anti-ban-checklist)
-- 🩺 [AI 报错代码与支付拒付一键速查器](https://chathds.com/tools/error-checker)
-- ⚖️ [AI 订阅 vs API 回本线计算器 & 本地 Token 估算器](https://chathds.com/tools/cost-calculator)
-- ✉️ [账号停权英文申诉信生成器](https://chathds.com/tools/appeal-generator)
+- 🧰 [免费 AI 开发者实用工具箱总览](https://chathds.com/tools/?ref=gh-claude-code-cn)
+- [Token 实时字数与算费器](https://chathds.com/tools/token-counter?ref=gh-claude-code-cn)：基于 MIT `gpt-tokenizer` 在浏览器本地计算 Token 数与各模型调用费用，文本不离开本机。
+- [Claude / ChatGPT 网络环境与防封风险自检器](https://chathds.com/tools/env-check?ref=gh-claude-code-cn)：3 秒 5 项并发体检（出口、时区、语言一致性），不记录原始 IP。
+- [四大 AI 厂商实时状态监控面板](https://chathds.com/status/?ref=gh-claude-code-cn)：OpenAI / Anthropic / Gemini / Cursor 实时状态与延迟。
+- 🛡 [Claude / ChatGPT / Cursor 账号安全与防封交互式自检表](https://chathds.com/tools/anti-ban-checklist?ref=gh-claude-code-cn)
+- 🩺 [AI 报错代码与支付拒付一键速查器](https://chathds.com/tools/error-checker?ref=gh-claude-code-cn)
+- ⚖️ [AI 订阅 vs API 回本线计算器 & 本地 Token 估算器](https://chathds.com/tools/cost-calculator?ref=gh-claude-code-cn)
+- ✉️ [账号停权英文申诉信生成器](https://chathds.com/tools/appeal-generator?ref=gh-claude-code-cn)
+- [30 项报错急救索引](https://chathds.com/fix/?ref=gh-claude-code-cn)
 
 ### 核心官方参考来源
 
